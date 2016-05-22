@@ -119,6 +119,7 @@ fi
 
 export PATH="/home/user/sublime/opt/sublime_text:$PATH"
 export PATH="/subversion_1.8/bin:$PATH"
+export PATH="$PATH:/home/user/bin/lib:/home/user/bin/bin"
 export SVN_EDITOR='vim -c "4,\$!cut -c-5 --complement | xargs svn diff --no-diff-deleted -x --ignore-eol-style" -c "set syntax=diff" +0'
 #LD_LIBRARY_PATH="/home/user/opt/gtk/lib"
 #      PATH="/home/user/opt/gtk/bin:$PATH"
