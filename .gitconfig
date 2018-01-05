@@ -14,3 +14,5 @@
   prompt = false
 ;[difftool "vimdiff"]
   ;path = /home/user/bin/vim/bin/vimdiff
+[gitreview]
+	remote = origin
