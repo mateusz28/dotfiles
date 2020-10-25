@@ -135,8 +135,8 @@ elif [ "$IP_ADDR" =  "192.0.2.10" ] ; then
   PS_MACHINE_COLOR="13m"
   PS_USR_COLOR="5m"
 else
-  PS_MACHINE_COLOR="12m"
-  PS_USR_COLOR="4m"
+  PS_MACHINE_COLOR="10m"
+  PS_USR_COLOR="2m"
 fi
 
 if [ -z "$INSIDE_VIFM" ]; then
