@@ -1,0 +1,7 @@
+#!/bin/bash
+TO_ADD=`fgst | xargs`
+if [ -z "$TO_ADD" ]; then
+  echo "To add list empty"
+  exit 0
+fi
+git reset `echo ${TO_ADD}`
