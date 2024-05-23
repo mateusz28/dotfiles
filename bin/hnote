@@ -23,7 +23,7 @@ fi
 echo -ne "# Tags: "
 read
 echo "# $REPLY" >> $HOME/notes/$NOTES_NAME
-echo '```' >> $HOME/notes/$NOTES_NAME
+echo '```'bash >> $HOME/notes/$NOTES_NAME
 echo "$COMMANDS" >> $HOME/notes/$NOTES_NAME
 echo '```' >> $HOME/notes/$NOTES_NAME
 echo "" >> $HOME/notes/$NOTES_NAME
